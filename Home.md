@@ -4,9 +4,9 @@ This page contains basic concepts of LINUX...
 
  
 
-****LINUX Learning:
+# LINUX Learning:
 
-# Topic 1: Installing and Configuring Apache Web Server on Ubuntu 18.04:
+### Topic 1: Installing and Configuring Apache Web Server on Ubuntu 18.04:
 1. 	Installing Apache Web Server
 1.	Run command to get updates of the Package:
 * 	$ sudo apt update
@@ -14,9 +14,11 @@ This page contains basic concepts of LINUX...
 * 	$sudo apt install apache2
 After confirming the installation, apt will install Apache and all required dependencies.
 2.	 Adjusting the Firewall
-*        Before testing Apache, it's necessary to modify the firewall settings to allow outside access to the default web 
- ports. Assuming that you followed the instructions in the prerequisites, you should have a UFW firewall configured to restrict access to your server.
-During installation, Apache registers itself with UFW to provide a few application profiles that can be used to enable or disable access to Apache through the firewall.
+* Before testing Apache, it's necessary to modify the firewall settings to allow outside access to the default web 
+  ports. Assuming that you followed the instructions in the prerequisites, you should have a UFW firewall configured to 
+  restrict access to your server.
+
+* During installation, Apache registers itself with UFW to provide a few application profiles that can be used to enable or disable access to Apache through the firewall.
 2.1	List the ufw application profiles by typing:
 * 	$sudo ufw app list
 * 	$sudo ufw allow ‘Apache Full’
@@ -37,10 +39,15 @@ During installation, Apache registers itself with UFW to provide a few applicati
 * 	$sudo sytemctl disable apache2
 3.6 To re enable the services to startup at boot, we can type:
 * 	$sudo sytemctl enable apache2
-****4.	Important Apache Files and Directories:
-****4.1	Content
+
+
+**4.	Important Apache Files and Directories:**
+
+**4.1	Content**
         : /var/www/html: The actual web content which by default only consists of the default apache page is served out of this directory. This can be changed by altering apache configuration files.
-****4.2	Server Configuration:
+
+**4.2	Server Configuration:**
+
 •	/etc/apache2: The Apache configuration directory. All of the Apache configuration files reside here.
 •	/etc/apache2/apache2.conf: The main Apache configuration file. This can be modified to make changes to the Apache global configuration. This file is responsible for loading many of the other files in the configuration directory.
 •	/etc/apache2/ports.conf: This file specifies the ports that Apache will listen on. By default, Apache listens on port 80 and additionally listens on port 443 when a module providing SSL capabilities is enabled.
